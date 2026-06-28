@@ -1,4 +1,4 @@
-import cookie from 'cookie'
+import { parseCookie } from 'cookie'
 import type { FastifyInstance } from 'fastify'
 import { registerMessageHandlers } from './handlers/message.handler.js'
 import { registerPresenceHandlers } from './handlers/presence.handler.js'
@@ -16,7 +16,7 @@ export const setupSocketHandlers = (fastify: FastifyInstance): (() => void) => {
         return next(new Error('AUTH_FAILED'))
       }
 
-      const cookies = cookie.parse(cookieHeader)
+      const cookies = parseCookie(cookieHeader)
       const token = cookies.token
       if (!token) {
         return next(new Error('AUTH_FAILED'))
