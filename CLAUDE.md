@@ -76,6 +76,10 @@ cd client && npx eslint .      # Lint client
 cd server && npx vitest run    # Run server unit tests (15 tests)
 ```
 
+### Git Workflow
+
+- Work on `development`. Pushing to `main` deploys to Railway.
+
 ### Critical Gotchas
 
 - **Prisma 7**: No `url` in `schema.prisma` datasource — URL goes in `prisma.config.ts` via `datasource.url: env('DATABASE_URL')`. Uses `import 'dotenv/config'` to load `.env`.
