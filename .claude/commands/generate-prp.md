@@ -10,6 +10,7 @@ The AI agent only gets the context you are appending to the PRP and training dat
 
 1. **Codebase Analysis**
    - Search for similar features/patterns in the codebase
+   - Search earlier plans in `docs/plans/` and `PRPs/`
    - Identify files to reference in PRP
    - Note existing conventions to follow (see CLAUDE.md)
    - Check test patterns for validation approach
@@ -66,7 +67,9 @@ Using PRPs/templates/prp_base.md as template:
 
 ## Output
 
-Save as: `PRPs/{feature-name}.md`
+Save as: `docs/plans/{feature-name}.md`
+
+Put `**Status:** active` under the title. Change it to `done` or `dropped` when the work ends.
 
 ## Quality Checklist
 

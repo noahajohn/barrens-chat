@@ -38,6 +38,7 @@ Implement a feature using using the PRP file.
    - Run final validation suite
    - Report completion status
    - Read the PRP again to ensure you have implemented everything
+   - Once the work is verified, set the PRP's `**Status:**` to `done`
 
 6. **Reference the PRP**
    - You can always reference the PRP again if needed
